@@ -9,7 +9,28 @@ Versioning: [Semantic Versioning](https://semver.org/spec/v2.0.0.html) — all `
 
 ## [Unreleased]
 
-Open roadmap.
+### Security
+
+- `hono` raised to 4.13.23, which fixes three advisories (GHSA-656w-x92q-369m,
+  GHSA-586x-c76g-h528, GHSA-mhwf-w6q6-q58w). The one closest to Cerefox is
+  GHSA-mhwf: on Bun, a request with no usable `Host` header could reach a route
+  that a reverse proxy blocks by path. Cerefox checks its API key inside the
+  server, not through proxy path rules, so its own gate was not affected. The
+  package now requires `^4.13.23`, so a fresh install gets the fix.
+- `cross-spawn` raised to 7.1.0 (GHSA-ghv9-86vm-4v8m, critical: command
+  injection when spawning a batch file on Windows). It comes in through the MCP
+  SDK's stdio client transport, which Cerefox never uses (it is a stdio server),
+  and through ESLint, a development tool. No release was exposed.
+- `minimatch` override raised from 11.0.3 to 11.0.8 (GHSA-cf2h-pxjq-68xw,
+  GHSA-c859-jr93-m5j4, GHSA-hqmv-qgp3-jx75: slow pattern compilation, an
+  inexact `escape()` and an unbounded pattern cache). Used only by the
+  development linters with the project's own patterns, never shipped.
+
+### Changed
+
+- Minor and patch dependency updates, among them `docx` 9.16.1, `pdfmake`
+  0.3.15, `vite` 8.4.0 and Mantine 9.8.2 (#382). The Word and PDF downloads are
+  covered by the UI tests and pass.
 
 ---
 
