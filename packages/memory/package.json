@@ -44,7 +44,7 @@
     "@supabase/supabase-js": "^2.119.2",
     "cli-progress": "^3.12.0",
     "commander": "^15.1.0",
-    "hono": "^4.13.19",
+    "hono": "^4.13.23",
     "mammoth": "^1.13.0",
     "ora": "^10.0.0",
     "picocolors": "^1.0.0",
@@ -60,7 +60,7 @@
   "devDependencies": {
     "@types/bun": "^1.4.5",
     "@types/cli-progress": "^3.11.5",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "@types/prompts": "^2.4.9",
     "typescript": "^6.0.3"
   },
