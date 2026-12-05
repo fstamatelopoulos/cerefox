@@ -9,7 +9,14 @@ Versioning: [Semantic Versioning](https://semver.org/spec/v2.0.0.html) — all `
 
 ## [Unreleased]
 
-Open roadmap.
+### Security
+
+- `cross-spawn` raised to 7.1.1 (GHSA-w3gc-668g-rf8f, high: command injection
+  on Windows when the command is not a plain program name) and the `minimatch`
+  override to 11.0.10 (GHSA-3924-r96c-gp9w, low). Both were published right
+  after 1.25.2 and have the same exposure as the 1.25.2 entries: `cross-spawn`
+  comes in only through code paths Cerefox never runs, and `minimatch` is used
+  only by the development linters. No release was exposed.
 
 ---
 
