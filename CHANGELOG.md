@@ -9,6 +9,12 @@ Versioning: [Semantic Versioning](https://semver.org/spec/v2.0.0.html) — all `
 
 ## [Unreleased]
 
+Open roadmap.
+
+---
+
+## [v1.25.2] -- 2026-12-05
+
 ### Security
 
 - `hono` raised to 4.13.23, which fixes three advisories (GHSA-656w-x92q-369m,
