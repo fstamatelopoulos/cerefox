@@ -29,6 +29,16 @@
 
 ## Current Focus
 
+**2026-12-05: 1.25.2 shipped (no schema change; #382, #384).** Security and
+dependency release: hono 4.13.23 (three advisories), cross-spawn 7.1.0,
+minimatch override 11.0.8, plus the Dependabot minor/patch batch. Two more
+advisories (cross-spawn < 7.1.1, minimatch <= 11.0.9) appeared right after the
+cut and are fixed on main (#385) for the next release. Staging: package suite
+513 pass, remote MCP 28/28, Playwright 44 against the released daemon, doctor
+green (EF v1.25.2). Cerefox Local and production upgraded to 1.25.2 (both
+backed up first). Next: the Node 24.x security release on Dec 9 (web image
+`MIN_NODE`, host Node), then #380 relations.
+
 **2026-11-24: 1.25.1 shipped (no schema change).** A tab opened before an
 upgrade failed Word/PDF downloads with a raw "Failed to fetch dynamically
 imported module" (#381): the shell is now served `no-cache`, hashed assets
