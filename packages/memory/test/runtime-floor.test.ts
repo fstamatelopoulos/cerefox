@@ -64,15 +64,17 @@ describe("the Node floor is one number, not two", () => {
 describe("the Node security floor (v1.23.1)", () => {
   test("below the floor on the same line is flagged; at or above, and other lines, are not", () => {
     const floor = NODE_SECURITY_FLOOR[MIN_NODE_MAJOR]!;
-    expect(nodeBelowSecurityFloor("24.22.2")).toBe(floor);
+    expect(nodeBelowSecurityFloor("24.23.9")).toBe(floor);
+    expect(nodeBelowSecurityFloor("24.22.3")).toBe(floor);
     expect(nodeBelowSecurityFloor("v24.22.1")).toBe(floor);
     expect(nodeBelowSecurityFloor("24.9.0")).toBe(floor);
     expect(nodeBelowSecurityFloor(floor)).toBeNull();
     expect(nodeBelowSecurityFloor(`${floor}-rc.1`)).toBe(floor);
-    expect(nodeBelowSecurityFloor("24.22.10")).toBeNull();
-    expect(nodeBelowSecurityFloor("24.23.0")).toBeNull();
-    expect(nodeBelowSecurityFloor("26.13.0")).toBe(NODE_SECURITY_FLOOR[26]);
-    expect(nodeBelowSecurityFloor("26.13.1")).toBeNull();
+    expect(nodeBelowSecurityFloor("24.24.10")).toBeNull();
+    expect(nodeBelowSecurityFloor("24.25.0")).toBeNull();
+    expect(nodeBelowSecurityFloor("26.13.1")).toBe(NODE_SECURITY_FLOOR[26]);
+    expect(nodeBelowSecurityFloor("26.14.0")).toBe(NODE_SECURITY_FLOOR[26]);
+    expect(nodeBelowSecurityFloor("26.15.0")).toBeNull();
     // No floor recorded for a line: not judged, never a false alarm.
     expect(nodeBelowSecurityFloor("28.0.0")).toBeNull();
   });

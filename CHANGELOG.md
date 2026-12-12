@@ -11,12 +11,28 @@ Versioning: [Semantic Versioning](https://semver.org/spec/v2.0.0.html) — all `
 
 ### Security
 
+- **Node.js security floor raised to 24.24.0 / 26.15.0**, the December 7
+  security releases (highest severity HIGH). The web image refuses to build on
+  an older Node (`MIN_NODE`), and `cerefox doctor` warns when the Node running
+  the CLI or `cerefox web` is below the floor for its line. The CLI keeps
+  working; upgrade Node when doctor says so. Cerefox Local runs on Bun and is
+  not affected.
+- `protobufjs` raised to 7.6.6 (GHSA-vr58-973w-rrxh, moderate; GHSA-85hq-9rm8-3w8q,
+  low). It comes in through the local embedder's ONNX runtime, which the
+  Cerefox Local image already installed at 7.6.6; this updates the repository's
+  lockfile. A fresh npm install already resolved the fixed version.
 - `cross-spawn` raised to 7.1.1 (GHSA-w3gc-668g-rf8f, high: command injection
   on Windows when the command is not a plain program name) and the `minimatch`
   override to 11.0.10 (GHSA-3924-r96c-gp9w, low). Both were published right
   after 1.25.2 and have the same exposure as the 1.25.2 entries: `cross-spawn`
   comes in only through code paths Cerefox never runs, and `minimatch` is used
   only by the development linters. No release was exposed.
+
+### Changed
+
+- Minor and patch dependency updates, among them `@supabase/supabase-js`
+  2.120.0, `postgres` 4.2.0, `docx` 9.16.2, `vite` 8.4.1, `eslint` 10.16.0 and
+  Mantine 9.8.3 (#386, #387).
 
 ---
 
