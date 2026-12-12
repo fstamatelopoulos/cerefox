@@ -29,6 +29,14 @@
 
 ## Current Focus
 
+**2026-12-11: 1.25.3 shipped (no schema change; #385-#388).** Security release:
+Node floor 24.24.0 / 26.15.0 (December 7 releases; `MIN_NODE` + doctor),
+protobufjs 7.6.6, cross-spawn 7.1.1, minimatch 11.0.10, plus two Dependabot
+batches. Staging: package 513, remote MCP 28/28, Playwright 44 against the
+released daemon, EF v1.25.3; the published web image runs Node 24.24.0.
+Pending: Cerefox Local and production upgrades, and the host's Node (26.13.1,
+below the new floor; doctor warns).
+
 **2026-12-05: 1.25.2 shipped (no schema change; #382, #384).** Security and
 dependency release: hono 4.13.23 (three advisories), cross-spawn 7.1.0,
 minimatch override 11.0.8, plus the Dependabot minor/patch batch. Two more
