@@ -22,6 +22,12 @@ Versioning: [Semantic Versioning](https://semver.org/spec/v2.0.0.html) — all `
   input; `semver` comes in through dependencies of the local embedder and the
   development linters.
 
+### Changed
+
+- Minor and patch dependency updates (#392), among them `@supabase/supabase-js`
+  2.120.1, `postgres` 4.3.0, `@hono/node-server` 2.1.13, `docx` 9.17.0, Mantine
+  9.9.1, `react-router-dom` 7.18.8 and `vite` 8.4.4.
+
 ---
 
 ## [v1.25.3] -- 2026-12-12
