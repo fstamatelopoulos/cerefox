@@ -9,7 +9,18 @@ Versioning: [Semantic Versioning](https://semver.org/spec/v2.0.0.html) — all `
 
 ## [Unreleased]
 
-Open roadmap.
+### Security
+
+- **Node.js 26 security floor raised to 26.15.1**, which fixes a use-after-free
+  in V8's `JSON.parse` (CVE-2026-143945, critical): rejecting certain malformed,
+  deeply nested JSON can corrupt process memory. `cerefox doctor` now warns on
+  Node 26 below 26.15.1. Node 24 is not affected, and its floor stays at
+  24.24.0; the web image runs Node 24.
+- `semver` raised to 7.8.6 and 6.3.2 (GHSA-rfgr-cjwv-66j6, moderate: a regular
+  expression denial of service in range parsing), in the repository lockfile and
+  the Cerefox Local image. Cerefox never parses a version range from untrusted
+  input; `semver` comes in through dependencies of the local embedder and the
+  development linters.
 
 ---
 

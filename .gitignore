@@ -246,6 +246,9 @@ _shared/node_modules/
 # dirs. (The v0.4.0 merge accidentally tracked these as symlinks — see iter-22
 # Decision Log for the cleanup story.)
 packages/*/node_modules/
+# The Cerefox Local runtime lockfile is tracked; its install dir is not (`bun audit
+# fix` in docker/local/runtime creates it).
+docker/local/runtime/node_modules/
 packages/*/dist/
 # Bundled-at-publish-time docs in @cerefox/memory. Source of truth is
 # the repo root; `scripts/bundle_package_docs.ts` copies into the
