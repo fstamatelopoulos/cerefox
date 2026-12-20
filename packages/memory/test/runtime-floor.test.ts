@@ -74,7 +74,9 @@ describe("the Node security floor (v1.23.1)", () => {
     expect(nodeBelowSecurityFloor("24.25.0")).toBeNull();
     expect(nodeBelowSecurityFloor("26.13.1")).toBe(NODE_SECURITY_FLOOR[26]);
     expect(nodeBelowSecurityFloor("26.14.0")).toBe(NODE_SECURITY_FLOOR[26]);
-    expect(nodeBelowSecurityFloor("26.15.0")).toBeNull();
+    expect(nodeBelowSecurityFloor("26.15.0")).toBe(NODE_SECURITY_FLOOR[26]);
+    expect(nodeBelowSecurityFloor("26.15.1")).toBeNull();
+    expect(nodeBelowSecurityFloor("26.16.0")).toBeNull();
     // No floor recorded for a line: not judged, never a false alarm.
     expect(nodeBelowSecurityFloor("28.0.0")).toBeNull();
   });

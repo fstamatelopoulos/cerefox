@@ -82,9 +82,10 @@ export const MIN_NODE_MAJOR = 24;
  * which refuses to build the web image on anything older.
  *   24.22.3 / 26.13.1 (2026-11-10): HIGH fixes in tls, http and http2.
  *   24.24.0 / 26.15.0 (2026-12-07): the December security release (highest severity HIGH).
+ *   26.15.1 (2026-12-17): V8 JSON.parse use-after-free (CVE-2026-143945, CRITICAL); Node 24 is not affected.
  * Node 26 is an LTS line (Lithium) above the supported floor, so it gets one too.
  */
-export const NODE_SECURITY_FLOOR: Record<number, string> = { 24: "24.24.0", 26: "26.15.0" };
+export const NODE_SECURITY_FLOOR: Record<number, string> = { 24: "24.24.0", 26: "26.15.1" };
 
 /** The security floor `node` is below, or null (unknown lines are not judged). */
 export function nodeBelowSecurityFloor(node: string): string | null {
