@@ -40,7 +40,7 @@
   ],
   "dependencies": {
     "@hono/node-server": "^2.1.13",
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "@supabase/supabase-js": "^2.120.1",
     "cli-progress": "^3.12.0",
     "commander": "^15.1.0",
