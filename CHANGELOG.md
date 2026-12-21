@@ -9,6 +9,12 @@ Versioning: [Semantic Versioning](https://semver.org/spec/v2.0.0.html) — all `
 
 ## [Unreleased]
 
+Open roadmap.
+
+---
+
+## [v1.25.4] -- 2026-12-21
+
 ### Security
 
 - **Node.js 26 security floor raised to 26.15.1**, which fixes a use-after-free
