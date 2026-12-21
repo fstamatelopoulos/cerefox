@@ -29,6 +29,16 @@
 
 ## Current Focus
 
+**2026-12-20: 1.25.4 shipped (no schema change; #391, #392).** Security release:
+Node 26 floor 26.15.1 (V8 `JSON.parse` use-after-free; Node 24 unaffected, the
+web image stays on 24.24.0), semver 7.8.6 / 6.3.2 in the repo and the Cerefox
+Local lockfile, plus the Dependabot minor/patch batch. Held back: #390 (hono 5),
+because the root override pins hono 4, so its CI never ran on 5, and the MCP SDK
+still requires hono 4; revisit when the SDK allows 5. Staging (restored after
+a free-tier inactivity pause): package 510, remote MCP 28/28, Playwright 44
+against the released daemon, EF v1.25.4. Pending: Cerefox Local and production
+upgrades, and the host's Node (26.13.1, below the 26.15.1 floor).
+
 **2026-12-11: 1.25.3 shipped (no schema change; #385-#388).** Security release:
 Node floor 24.24.0 / 26.15.0 (December 7 releases; `MIN_NODE` + doctor),
 protobufjs 7.6.6, cross-spawn 7.1.1, minimatch 11.0.10, plus two Dependabot
