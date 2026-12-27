@@ -9,7 +9,20 @@ Versioning: [Semantic Versioning](https://semver.org/spec/v2.0.0.html) — all `
 
 ## [Unreleased]
 
-Open roadmap.
+### Security
+
+- `es-toolkit` raised to 1.53.1 (CVE-2026-144776, high: code injection
+  through its `template` function). It comes in only through the dashboard's
+  charting library, which never calls `template`, so no release was exposed.
+- `postcss-selector-parser` raised to 7.1.8 (CVE-2026-144684, moderate: quadratic
+  selector parsing). Frontend build tooling only.
+- `hono` raised to 4.13.28, and the minimum `@cerefox/memory` declares to
+  4.13.26 (GHSA-fchq-xxfc-3c5m, low: Host header path confusion in the AWS
+  Lambda adapter, which Cerefox does not use).
+
+### Changed
+
+- `@modelcontextprotocol/sdk` 1.32.3 and `@playwright/test` (#393).
 
 ---
 
