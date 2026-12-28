@@ -9,6 +9,12 @@ Versioning: [Semantic Versioning](https://semver.org/spec/v2.0.0.html) — all `
 
 ## [Unreleased]
 
+Open roadmap.
+
+---
+
+## [v1.25.5] -- 2026-12-28
+
 ### Security
 
 - `es-toolkit` raised to 1.53.1 (CVE-2026-144776, high: code injection
