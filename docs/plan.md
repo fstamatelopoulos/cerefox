@@ -29,6 +29,16 @@
 
 ## Current Focus
 
+**2026-12-28: 1.25.5 shipped (no schema change; #393, #396).** Security release:
+es-toolkit 1.53.1 (high, but reached only through recharts, which never calls
+`template`), postcss-selector-parser 7.1.8 (build tooling), hono 4.13.28 with
+`@cerefox/memory`'s own minimum at 4.13.26 (npm installs do not see the root
+override), MCP SDK 1.32.3. Held back: #394 (hono 5; the MCP SDK still requires
+hono 4, and the 4.x line still gets patches) and #395 (TypeScript 7, a
+compiler-only major; do it as its own change). Staging: package 510, remote MCP
+28/28, Playwright 44 against the released daemon, EF v1.25.5. Pending: Cerefox
+Local and production upgrades; `/usr/local/bin/node` still 26.13.1.
+
 **2026-12-20: 1.25.4 shipped (no schema change; #391, #392).** Security release:
 Node 26 floor 26.15.1 (V8 `JSON.parse` use-after-free; Node 24 unaffected, the
 web image stays on 24.24.0), semver 7.8.6 / 6.3.2 in the repo and the Cerefox
