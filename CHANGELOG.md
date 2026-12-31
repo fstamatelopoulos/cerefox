@@ -9,6 +9,12 @@ Versioning: [Semantic Versioning](https://semver.org/spec/v2.0.0.html) — all `
 
 ## [Unreleased]
 
+Open roadmap.
+
+---
+
+## [v1.25.6] -- 2026-12-31
+
 ### Security
 
 - `minimatch` raised to 11.0.25, with its helper `@isaacs/nonrecursive-glob-match`
