@@ -9,7 +9,20 @@ Versioning: [Semantic Versioning](https://semver.org/spec/v2.0.0.html) — all `
 
 ## [Unreleased]
 
-Open roadmap.
+### Security
+
+- `minimatch` raised to 11.0.25, with its helper `@isaacs/nonrecursive-glob-match`
+  at 1.1.15 and `brace-expansion` at 5.1.6 (CVE-2026-162207, CVE-2026-162208,
+  CVE-2026-162209, moderate: CPU and memory exhaustion on crafted or repeated
+  patterns; plus two low-severity cache-key mix-ups). It comes in only through
+  the frontend's lint tooling (eslint, typescript-eslint); Cerefox does not
+  import it, and neither the npm package nor the images ship it.
+
+### Changed
+
+- Dependency updates (#397): `@supabase/supabase-js` 2.121.0,
+  `@hono/node-server` 2.2.0, Mantine 9.9.2, `vite` 8.4.6 and ten more minor and
+  patch updates.
 
 ---
 
