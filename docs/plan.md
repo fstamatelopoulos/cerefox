@@ -29,6 +29,11 @@
 
 ## Current Focus
 
+**2026-12-31: 1.25.6 shipped (no schema change; #397, #400).** Security release:
+minimatch 11.0.25 (five advisories, lint tooling only), with brace-expansion's
+override floor raised to ^5.1.6 because 11.0.25 declares it. Held back: #395
+(TypeScript 7), #398 (hono 5, still blocked by the MCP SDK), #399 (diff 10).
+
 **2026-12-28: 1.25.5 shipped (no schema change; #393, #396).** Security release:
 es-toolkit 1.53.1 (high, but reached only through recharts, which never calls
 `template`), postcss-selector-parser 7.1.8 (build tooling), hono 4.13.28 with
